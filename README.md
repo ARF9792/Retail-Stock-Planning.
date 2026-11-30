@@ -3,7 +3,8 @@
 A complete, viva-friendly machine-learning project for daily retail demand forecasting and stock decisions under a strict 14-day information cutoff.
 
 **Problem ID:** PID 3 - Retail Stock Planning  
-**Final report:** [PID3 Retail Stock Planning](PID3_Retail_Stock_Planning.pdf)  
+**Team name:** DRS  
+**Final report:** [PID3 DRS](PID3_DRS.pdf)  
 **Repository:** [GitHub](https://github.com/ARF9792/Retail-Stock-Planning.)  
 **Dataset:** [AutoGluon FEV Favorita Stores 1D](https://huggingface.co/datasets/autogluon/fev_datasets)
 
@@ -71,7 +72,7 @@ Use `--force-rebuild-features` only when changing feature engineering.
 ```text
 app.py                         Streamlit user interface
 train.py                       End-to-end training and analysis pipeline
-PID3_Retail_Stock_Planning.pdf Final submission report
+PID3_DRS.pdf                   Final submission report
 src/data.py                    Loading, features and chronological splits
 src/modeling.py                Models, evaluation and saved predictions
 src/metrics.py                 WAPE and stock-cost definitions

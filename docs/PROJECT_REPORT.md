@@ -1,9 +1,9 @@
 # PID 3 Retail Stock Planning Final Project Report
 
-**Team name:** Retail Stock Planning  
+**Team name:** DRS  
 **GitHub repository:** [https://github.com/ARF9792/Retail-Stock-Planning.](https://github.com/ARF9792/Retail-Stock-Planning.)  
 **Dataset:** [AutoGluon FEV Favorita Stores 1D](https://huggingface.co/datasets/autogluon/fev_datasets)  
-**Submission report:** `PID3_Retail_Stock_Planning.pdf`
+**Submission report:** `PID3_DRS.pdf`
 
 ## Requirements coverage
 
