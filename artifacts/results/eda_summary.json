@@ -1,0 +1,12 @@
+{
+  "rows_after_feature_warmup": 2599034,
+  "series": 1579,
+  "start_date_after_feature_warmup": "2013-02-12",
+  "end_date": "2017-08-15",
+  "mean_daily_sales_per_series_row": 401.5232238769531,
+  "median_daily_sales_per_series_row": 19.0,
+  "zero_sales_rate": 0.23841088650629427,
+  "promotion_row_rate": 0.22803049132870135,
+  "families": 32,
+  "stores": 51
+}

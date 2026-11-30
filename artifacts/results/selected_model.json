@@ -1,0 +1,5 @@
+{
+  "selected_on": "validation WAPE only",
+  "model": "Random Forest",
+  "validation_WAPE": 0.1813087860105142
+}

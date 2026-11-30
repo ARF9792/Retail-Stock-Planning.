@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.pyc
+artifacts/models/*.joblib
+data/processed/*.parquet
+artifacts/results/test_predictions.parquet
+report_render/

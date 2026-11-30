@@ -1,0 +1,24 @@
+model,feature,importance
+Random Forest,lag_14,0.698704610936792
+Random Forest,rolling_mean_7_at_cutoff,0.11813772595682102
+Random Forest,rolling_mean_28_at_cutoff,0.052696402903678975
+Random Forest,lag_28,0.048657311441129544
+Random Forest,lag_21,0.03523058945108925
+Random Forest,lag_42,0.012365031094457565
+Random Forest,lag_35,0.008751750429366415
+Random Forest,day_of_month,0.006108588322006631
+Random Forest,week_of_year,0.003441565924149214
+Random Forest,onpromotion,0.0033418063128745966
+Random Forest,month,0.003154456240408839
+Random Forest,oil_price_lag14,0.002307988127806503
+Random Forest,rolling_std_7_at_cutoff,0.0015244399323816227
+Random Forest,family,0.0012614118709328094
+Random Forest,series_id,0.001088394891600556
+Random Forest,holiday,0.000806804805608057
+Random Forest,store_nbr,0.0006260328844085284
+Random Forest,cluster,0.0006239280446173354
+Random Forest,day_of_week,0.00044983826070426784
+Random Forest,city,0.0002585694572852486
+Random Forest,store_type,0.00025722819913130007
+Random Forest,state,0.00013828194249308106
+Random Forest,is_weekend,6.724257025671487e-05

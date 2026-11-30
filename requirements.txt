@@ -1,0 +1,12 @@
+numpy>=2.0,<2.4
+pandas>=2.2,<2.4
+pyarrow>=18,<23
+scikit-learn>=1.5,<1.8
+xgboost>=2.1,<4
+streamlit>=1.40,<2
+plotly>=5.24,<7
+joblib>=1.4,<2
+matplotlib>=3.9,<4
+seaborn>=0.13,<1
+shap>=0.46,<1
+pytest>=8,<10
